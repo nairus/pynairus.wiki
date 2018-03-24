@@ -72,7 +72,42 @@ You can also use coverage with your unit tests.
 Proceed like this:
 
 ```bash
-coverage run -m unittest discover -s tests/
+coverage run --source=pynairus -m unittest discover -s tests/
+```
+
+**Note:** `--source` option specify the source for collecting coverage datas.
+It will exclude the `tests` folder.
+
+To see a detail report launch the command:
+
+```bash
+coverage report -m
+```
+
+And it will output:
+
+```bash
+Name                                        Stmts   Miss  Cover   Missing
+-------------------------------------------------------------------------
+pynairus\__init__.py                            5      0   100%
+pynairus\actions\__init__.py                    1      0   100%
+pynairus\actions\list_operators_action.py      10      4    60%   14-16, 20-21
+pynairus\actions\version_action.py             11      4    64%   15-17, 21-22
+pynairus\config\__init__.py                     4      0   100%
+pynairus\config\app_config.py                 142      0   100%
+pynairus\config\app_context.py                 84      0   100%
+pynairus\errors\__init__.py                     1      0   100%
+pynairus\errors\app_error.py                   11      0   100%
+pynairus\helpers\__init__.py                    1      0   100%
+pynairus\helpers\file_helper.py                11      0   100%
+pynairus\helpers\string_helper.py               7      0   100%
+pynairus\pymath.py                             67     51    24%   64-142
+pynairus\strategies\__init__.py                 1      0   100%
+pynairus\strategies\operator_strategy.py       70      4    94%   19-21, 26
+pynairus\validators\__init__.py                 1      0   100%
+pynairus\validators\operator_validator.py      17      0   100%
+-------------------------------------------------------------------------
+TOTAL                                         444     63    86%
 ```
 
 ## ANNEXE
