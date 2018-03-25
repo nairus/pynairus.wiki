@@ -110,9 +110,7 @@ pynairus\validators\operator_validator.py      17      0   100%
 TOTAL                                         444     63    86%
 ```
 
-## ANNEXE
-
-For more information see:
+## SOURCES
 
 * [Official documentation](https://coverage.readthedocs.io/en/latest/index.html) (en)
 * [Code coverage Tutorial](http://deusyss.developpez.com/tutoriels/Python/Coverage/) (fr)
