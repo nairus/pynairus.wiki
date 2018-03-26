@@ -23,7 +23,7 @@ coverage run run.py 10 20 2
 ```
 
 This command generate a `.coverage` file that contains the datas of code coverage
-during the execution of the script.
+during the execution of the script.  
 Then you can output a simple report like this:
 
 ```bash
@@ -63,19 +63,19 @@ You can also generate a HTML report more detailed using this command:
 coverage html -d coverage
 ```
 
-It will generate the report into the `coverage` folder.
+It will generate the report into the `coverage` folder.  
 You can see the report launching the `index.html` file with a web navigator.
 
 ## USAGE WITH UNIT TESTS
 
-You can also use coverage with your unit tests.
+You can also use coverage with your unit tests.  
 Proceed like this:
 
 ```bash
 coverage run --source=pynairus -m unittest discover -s tests/
 ```
 
-**Note:** `--source` option specify the source for collecting coverage datas.
+**Note:** `--source` option specify the source for collecting coverage datas.  
 It will exclude the `tests` folder.
 
 To see a detail report launch the command:
